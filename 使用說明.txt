@@ -1,0 +1,1 @@
+把efficientnet_b0_best丟到Google colab的檔案裡可以使用最後一個程式碼打開網頁
